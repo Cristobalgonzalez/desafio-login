@@ -1,0 +1,18 @@
+.registro-container {
+  max-width: 450px;
+  width: 100%;
+}
+
+.registro-container .card {
+  border-radius: 15px;
+  border: none;
+}
+
+.registro-container h2 {
+  color: #333;
+  font-weight: 600;
+}
+
+.social-buttons {
+  margin: 15px 0;
+}

@@ -1,0 +1,17 @@
+.custom-alert {
+  border-radius: 5px;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  text-align: center;
+  border: none;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}
